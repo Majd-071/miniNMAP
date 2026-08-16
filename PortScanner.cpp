@@ -57,7 +57,7 @@ bool PortScanner::Scanport(int port) {
 
     vector<thread> threads;
     mutex mtx;
-    int batch_size = 500;
+    size_t batch_size = 500;
 
     for (int port = start_port; port <= end_port; port++) {
         
