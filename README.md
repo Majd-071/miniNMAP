@@ -12,6 +12,6 @@ MiniNmap is a lightning-fast, custom-built TCP port scanner written in C++11. It
 Clone the repository and compile the code using `make`:
 
 ```bash
-git clone [https://github.com/Majd-071/mininmap.git](https://github.com/Majd-071/mininmap.git)
-cd mininmap
+git clone https://github.com/Majd-071/miniNMAP.git
+cd miniNMAP
 make
